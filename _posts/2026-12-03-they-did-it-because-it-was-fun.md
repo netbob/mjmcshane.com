@@ -110,6 +110,12 @@ The December panic was the bill coming due for a bet — that some maths problem
 
 One coincidence, for the record: Deutsch's paper was published in July 1985. The same year, on a different kind of machine entirely, two teenagers were dialing each other across an ocean on a phone line — and the conversation they were having was, in Deutsch's sense, a physical process too. But that is another story.
 
+<div style="background:#0a0f0a; border:1px solid #1f3d1f; border-radius:.5rem; padding:1rem 1.25rem; margin:1.5rem 0;">
+<pre style="margin:0; color:#33ff33; font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.95rem; line-height:1.6; background:transparent; border:0; padding:0;">LDA DARK   ; load the dark
+STA SPACE  ; store it in the space
+NOP        ; nothing</pre>
+</div>
+
 ## Sources
 
 - ACM, 2025 Turing Award: https://awards.acm.org/about/2025-turing
