@@ -44,4 +44,6 @@ The full procedure — the commands, the udev rule, the systemd service, and the
 
 ## The guide
 
-[Pi 400 SSD TRIM setup guide](/assets/downloads/pi400-trim/pi400-ssd-trim-setup.md) — the complete procedure, as a downloadable file.
+[Pi 400 SSD TRIM setup guide](/assets/downloads/pi400-trim/pi400-ssd-trim-setup.md) — the complete Pi 400 procedure, as a downloadable file.
+
+[Pi 400 & Pi 4 8GB SSD TRIM setup guide](/assets/downloads/pi400-trim/rpi-ssd-trim-setup.md) — the comparison guide covering both systems, as a downloadable file.
