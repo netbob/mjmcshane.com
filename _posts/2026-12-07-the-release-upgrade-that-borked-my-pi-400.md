@@ -54,3 +54,12 @@ One UNMAP still slips through at about 33 seconds into each boot. The issuer is 
 ## Epilogue
 
 The Pi 400 is now `netbob-bench` — renamed, on Tailscale, and the bench machine again, with a 15.6-inch panel on the way so I don't have to SSH into it. The borking cost an evening. The recovery taught me more than the upgrade did.
+
+## The toolkit
+
+I put the recovery pieces from this post in one place, so the next time it happens I am not starting from scratch:
+
+- [Recovery cheat sheet](/assets/downloads/pi400-toolkit/RECOVERY-CHEATSHEET.md) — the checks and fixes for a missing `wlan0` and for the boot "sector error".
+- [Wi-Fi diagnostic script](/assets/downloads/pi400-toolkit/diagnose-wifi.sh) — prints the state that matters when Wi-Fi is gone. It only prints; it changes nothing.
+- [Toolkit README](/assets/downloads/pi400-toolkit/README.md) — what is in the kit and why `nmcli` is not in it.
+- [linux-firmware-raspi_12-0ubuntu1.1_arm64.deb](https://ports.ubuntu.com/ubuntu-ports/pool/restricted/l/linux-firmware-raspi/linux-firmware-raspi_12-0ubuntu1.1_arm64.deb) — the firmware package itself, from Ubuntu Ports. Copy it onto a USB stick *before* you need it; with no network you cannot fetch it.
